@@ -150,6 +150,16 @@ These aren't in the repo. Add them locally if you need those features:
 
 Bench-test with **props off**, check the generated parameters before flying, and fly the first test somewhere open, with a failsafe configured.
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/rc-plane-speedybee-wing405"><img src="https://raw.githubusercontent.com/Prateek-elec/rc-plane-speedybee-wing405/main/docs/banner.png" alt="Scratch-built ArduPilot plane"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/rc-plane-speedybee-wing405">Scratch-built ArduPilot plane</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 flight controller"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 flight controller</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar
