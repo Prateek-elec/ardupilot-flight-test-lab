@@ -150,6 +150,32 @@ These aren't in the repo. Add them locally if you need those features:
 
 Bench-test with **props off**, check the generated parameters before flying, and fly the first test somewhere open, with a failsafe configured.
 
+## Applications
+
+- Designing PID gains from a model instead of trial and error
+- System ID of a real drone from flight data
+- Testing controllers in a 6-DOF sim before flying
+- Coursework and research in UAV control
+
+## FAQ
+
+<details><summary><b>Do I need flight data?</b></summary>
+
+Yes, ArduPilot .BIN logs from your aircraft; the toolkit fits a model to them.
+
+</details>
+
+<details><summary><b>Is this for PX4?</b></summary>
+
+It is built around ArduPilot logs and parameters.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **ArduPilot MATLAB** · **drone system identification** · **LQR quadcopter** · **PID tuning MATLAB** · **6DOF drone simulation** · **ArduPilot SITL HIL** · **UAV control design**.
+
+
 ## More projects
 
 <table>
