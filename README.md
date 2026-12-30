@@ -29,7 +29,7 @@ So I built a MATLAB lab that reads ArduPilot flight logs, finds the problem, ide
 ## The story
 
 1. 💥 **The crash:** a 2S quad went down mid-flight.
-2. 🔍 **The log review** (`fc_log_analysis`, `logs_review`) showed vibration jumping **~500×** (0.04 → 19 m/s²) right before it. The cause was mechanical: motor screws. That became the [post-crash checklist](post_crash_checklist.md).
+2. 🔍 **The log review** (`fc_log_analysis`, `logs_review`) showed vibration of about **46 m/s²** the day before, well above the 30 m/s² limit. The cause was mechanical: motor screws. After the fixes it fell to 15–22 m/s². The findings became the [post-crash checklist](post_crash_checklist.md).
 3. 🧠 **Same logs, new tune:** the rate loop was identified from 400 Hz flight data and LQR designed new PID gains with proper margins.
 4. 🧪 **Proved before flying:** the new tune was flown on ArduCopter SITL with turbulence and vibration. The HIL run on the real board is the next step.
 5. 📜 **One command for next time:** all of it is packaged so any ArduPilot log goes in and a tuned `.param` comes out.
