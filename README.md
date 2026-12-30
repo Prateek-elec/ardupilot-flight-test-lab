@@ -4,12 +4,12 @@
 
 **My drone crashed. The flight log knew why before I did.**
 
-So I built a MATLAB lab that reads ArduPilot flight logs, finds the problem, identifies the airframe, designs better PID gains with LQR, proves them on real ArduCopter firmware (SITL) and on the real board (HIL), then writes the `.param` file to load.
+So I built a MATLAB lab that reads ArduPilot flight logs, finds the problem, identifies the airframe, designs better PID gains with LQR, tests them on real ArduCopter firmware (SITL), then writes the `.param` file to load. Hardware-in-the-loop (HIL) scripts for the real board are included.
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2026a-E16737?style=for-the-badge)
 ![ArduPilot](https://img.shields.io/badge/ArduPilot-ArduCopter-0B8ED8?style=for-the-badge&logo=ardupilot&logoColor=white)
 ![Control](https://img.shields.io/badge/control-LQR%20%E2%86%92%20PID-8b5cf6?style=for-the-badge)
-![HIL](https://img.shields.io/badge/testing-SITL%20%2B%20HIL-22c55e?style=for-the-badge)
+![SITL](https://img.shields.io/badge/testing-SITL-22c55e?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-22c55e?style=for-the-badge)
 
 **No MATLAB?** The log health check is also available as a free Python tool: [ArduPilot Log Doctor](https://github.com/Prateek-elec/ardupilot-log-doctor).
@@ -23,7 +23,7 @@ So I built a MATLAB lab that reads ArduPilot flight logs, finds the problem, ide
 - 📜 **Flight log in, tuned drone out:** pick a DataFlash `.BIN`, press Tune, load the `.param` it writes.
 - 🧪 **Real firmware, simulated physics:** ArduCopter SITL flies a validated MATLAB 6-DOF quad model.
 - 🎯 **Control theory, not guesswork:** the rate loop is identified from 400 Hz flight data, then LQR (LQI) designs the PID gains with phase- and gain-margin checks.
-- 🔌 **Tested on the real board:** two-level hardware-in-the-loop, from I/O checks to full simulation-on-hardware missions.
+- 🔌 **Ready for the real board:** two-level hardware-in-the-loop scripts, from I/O checks to simulation-on-hardware missions. Checked on a PC simulator; not yet run on the board.
 - 📊 **Benchmark your board:** compare noise and tracking against 11 commercial flight controllers using public flight logs.
 
 ## The story
@@ -31,7 +31,7 @@ So I built a MATLAB lab that reads ArduPilot flight logs, finds the problem, ide
 1. 💥 **The crash:** a 2S quad went down mid-flight.
 2. 🔍 **The log review** (`fc_log_analysis`, `logs_review`) showed vibration jumping **~500×** (0.04 → 19 m/s²) right before it. The cause was mechanical: motor screws. That became the [post-crash checklist](post_crash_checklist.md).
 3. 🧠 **Same logs, new tune:** the rate loop was identified from 400 Hz flight data and LQR designed new PID gains with proper margins.
-4. 🧪 **Proved before flying:** the new tune was flown on ArduCopter SITL with turbulence and vibration, then on the real board in HIL.
+4. 🧪 **Proved before flying:** the new tune was flown on ArduCopter SITL with turbulence and vibration. The HIL run on the real board is the next step.
 5. 📜 **One command for next time:** all of it is packaged so any ArduPilot log goes in and a tuned `.param` comes out.
 
 ## The pipeline
